@@ -9,7 +9,7 @@ name: deploy my terraform resources
 #     branches:
 #       - main
 
-jobs:
+jobs:    
   deploy-plan:
     name: Terraform Plan
     if: github.event_name == 'pull_request'
