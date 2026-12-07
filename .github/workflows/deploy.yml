@@ -3,7 +3,7 @@ name: deploy my terraform resources
  on:
    push:
      branches:  
-         main
+       - main
    pull_request:
      branches:
        - main
