@@ -1,11 +1,11 @@
 name: deploy my terraform resources
 
 # on:
-#   pull_request:
+#   push:
 #     branches:
 #       - main
 
-#   push:
+#   pull_request:
 #     branches:
 #       - main
 
