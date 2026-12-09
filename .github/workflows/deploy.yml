@@ -1,6 +1,6 @@
 name: deploy my terraform resources
 
- on:
+ "on":
    push:
      branches:  
        - main
