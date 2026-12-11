@@ -1,13 +1,14 @@
 name: deploy my terraform resources
 
-# on:
-#   pull_request:
-#     branches:
-#       - main
+on:
+   pull_request:
 
-#   push:
-#     branches:
-#       - main
+    branches:
+       - main
+
+   push:
+     branches:
+       - main
 
 jobs:
   deploy-plan:
